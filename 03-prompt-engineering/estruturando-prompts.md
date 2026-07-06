@@ -2,71 +2,95 @@
 
 ## Introdução
 
-A qualidade das respostas geradas por Claude está diretamente relacionada à qualidade das instruções fornecidas.
+A qualidade das respostas produzidas por modelos de Inteligência Artificial está diretamente relacionada à qualidade das instruções fornecidas pelo usuário.
 
-Estruturar corretamente um prompt reduz ambiguidades e aumenta a previsibilidade dos resultados.
+Prompts bem estruturados reduzem ambiguidades, aumentam a previsibilidade das respostas e permitem resultados mais alinhados aos objetivos desejados.
 
----
-
-## Framework Básico
-
-Uma boa solicitação normalmente contém três elementos:
-
-### 1. Contexto
-
-Explique quem você é e qual é o cenário.
-
-Exemplo:
-
-> Sou analista de infraestrutura responsável por ambientes Microsoft 365 e Azure.
+Mais importante do que conhecer técnicas complexas é aprender a comunicar claramente contexto, objetivos e expectativas.
 
 ---
 
-### 2. Objetivo
+## O Que É Um Prompt?
 
-Explique exatamente o que precisa.
+Um prompt é qualquer instrução fornecida a um sistema de IA.
 
-Exemplo:
+Pode variar desde uma pergunta simples até uma solicitação complexa contendo contexto, regras, restrições e exemplos.
 
-> Analise esta política de segurança e identifique possíveis melhorias.
+Exemplo simples:
 
----
+> Explique o que é Model Context Protocol.
 
-### 3. Regras
+Exemplo estruturado:
 
-Defina restrições e expectativas.
-
-Exemplo:
-
-> Utilize linguagem técnica, apresente recomendações priorizadas e responda em português.
+> Sou analista de infraestrutura e estou estudando MCP para aplicar em ambientes corporativos. Explique o conceito utilizando linguagem técnica, apresente exemplos práticos e responda em português.
 
 ---
 
 ## Estrutura Recomendada
 
+Uma estrutura simples e eficiente pode ser composta por três elementos principais:
+
+### Contexto
+
+Explique quem você é, qual cenário está sendo analisado e quais informações são relevantes.
+
+Exemplo:
+
+> Sou administrador Microsoft 365 responsável por ambientes corporativos em Azure.
+
+---
+
+### Objetivo
+
+Descreva exatamente o que deseja que a IA faça.
+
+Exemplo:
+
+> Analise esta política de segurança e identifique oportunidades de melhoria.
+
+---
+
+### Regras
+
+Defina restrições e características da resposta.
+
+Exemplo:
+
+> Responda em português, utilizando linguagem técnica e formato executivo.
+
+---
+
+## Framework Básico
+
 ```text
 Contexto
 
 Quem sou?
-Qual problema estou resolvendo?
+Qual ambiente estou analisando?
 
 Objetivo
 
-O que preciso que Claude faça?
+O que preciso que a IA faça?
 
 Regras
 
-Formato
-Estilo
-Idioma
-Restrições
+Como a resposta deve ser entregue?
 ```
+
 ---
 
-## Exemplo
+## Exemplo Prático
+
+### Prompt Inicial
 
 ```text
-Sou administrador Microsoft 365 responsável por governança e segurança.
+Analise este documento.
+```
+
+### Prompt Estruturado
+
+```text
+Sou analista de infraestrutura responsável por ambientes Microsoft 365 e Azure.
 
 Analise o documento anexado e identifique:
 
@@ -74,24 +98,164 @@ Analise o documento anexado e identifique:
 - riscos de segurança
 - oportunidades de melhoria
 
-Responda em português utilizando formato executivo.
+Apresente o resultado em formato executivo e responda em português.
 ```
 
 ---
 
-## Melhoria Contínua
+## O Papel do Contexto
 
-Caso a resposta não esteja adequada:
+Quanto mais relevante for o contexto fornecido, maior tende a ser a qualidade do resultado.
 
-- Adicione mais contexto
-- Detalhe melhor o objetivo
-- Explique o que não gostou
-- Solicite uma nova abordagem
+Informações úteis incluem:
+
+- Área de atuação
+- Objetivo da tarefa
+- Público-alvo
+- Ferramentas envolvidas
+- Restrições técnicas
+- Requisitos organizacionais
+
+---
+
+## O Papel dos Exemplos
+
+Exemplos ajudam a reduzir ambiguidades.
+
+Ao mostrar um formato esperado, a IA tende a produzir respostas mais consistentes.
+
+Exemplo:
+
+```text
+Utilize a seguinte estrutura:
+
+Resumo Executivo
+Riscos
+Recomendações
+Conclusão
+```
+
+---
+
+## Engenharia de Prompts Não É Fórmula Mágica
+
+Não existe um modelo único de prompt que funcione para todas as situações.
+
+Prompts eficientes normalmente evoluem através de:
+
+- Experimentação
+- Iteração
+- Ajustes sucessivos
+- Aprendizado contínuo
+
+A interação com IA deve ser vista como uma conversa colaborativa e não como uma simples execução de comandos.
+
+---
+
+## Erros Comuns
+
+### Falta de Contexto
+
+Exemplo:
+
+```text
+Analise este problema.
+```
+
+---
+
+### Objetivos Ambíguos
+
+Exemplo:
+
+```text
+Melhore este texto.
+```
+
+Sem indicar para qual público ou finalidade.
+
+---
+
+### Ausência de Restrições
+
+Exemplo:
+
+```text
+Explique Azure.
+```
+
+Sem definir profundidade, idioma ou formato.
+
+---
+
+### Excesso de Informações Irrelevantes
+
+Muito contexto também pode prejudicar a clareza da solicitação.
+
+O ideal é fornecer informações relevantes e diretamente relacionadas ao objetivo.
+
+---
+
+## Aplicações em Ambientes Corporativos
+
+Prompts estruturados podem apoiar atividades como:
+
+### Infraestrutura
+
+- Troubleshooting
+- Documentação técnica
+- Runbooks
+
+### Cloud
+
+- Revisão arquitetural
+- Análise de configurações
+- Planejamento de soluções
+
+### Segurança
+
+- Revisão de controles
+- Análise de riscos
+- Políticas de segurança
+
+### Governança
+
+- Procedimentos
+- Conformidade
+- Auditorias
+
+### Automação
+
+- Scripts PowerShell
+- Python
+- Terraform
+- Bicep
+
+---
+
+## Boas Práticas
+
+- Seja claro
+- Seja específico
+- Defina objetivos
+- Informe restrições
+- Utilize exemplos quando possível
+- Refine os resultados através de novas interações
+
+---
+
+## Principais Lições
+
+- Bons prompts reduzem ambiguidades.
+- Contexto é fundamental para respostas de qualidade.
+- Objetivos claros produzem resultados melhores.
+- Exemplos aumentam a consistência.
+- Iteração faz parte do processo.
 
 ---
 
 ## Conclusão
 
-Prompts eficientes não dependem de fórmulas mágicas.
+Estruturar prompts não consiste em decorar fórmulas, mas em desenvolver a capacidade de comunicar problemas, objetivos e expectativas de forma clara.
 
-Os melhores resultados normalmente são obtidos através de contexto claro, objetivos bem definidos e refinamento contínuo das interações.
+À medida que a experiência com IA aumenta, a qualidade dos prompts tende a evoluir naturalmente, resultando em interações mais eficientes e produtivas.
