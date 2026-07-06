@@ -1,57 +1,130 @@
 # 🚀 Engenharia de IA Generativa
 
-> Base de conhecimento sobre Inteligência Artificial Generativa aplicada a ambientes corporativos.
+![Status](https://img.shields.io/badge/status-em_desenvolvimento-blue)
+![Fundamentos](https://img.shields.io/badge/fundamentos-v1_concluído-success)
+![Foco](https://img.shields.io/badge/foco-AI_Engineering-orange)
+![Licença](https://img.shields.io/badge/licença-MIT-green)
+
+Base de conhecimento sobre Inteligência Artificial Generativa aplicada a ambientes corporativos.dulos
+- [📈 Status do Projeto](#filosofia-do-projeto
+- #-licença
 
 ---
 
-## 🎯 Objetivo
+# 🚀 Comece por Aqui
 
-Este repositório tem como objetivo organizar conhecimentos relacionados à Engenharia de IA Generativa, reunindo conceitos, práticas, experimentações e aplicações utilizadas em ambientes corporativos.
+Se você está iniciando seus estudos em IA Generativa, siga esta sequência:
 
-O conteúdo é construído de forma contínua a partir de estudos, experiências práticas e aplicação em cenários reais.
-
-A proposta não é reproduzir cursos ou documentações existentes, mas transformar conhecimento em conteúdo estruturado, reutilizável e de longo prazo.
+1. 📖 Fundamentos
+2. 🤖 Claude AI
+3. ✍️ Prompt Engineering
+4. 💻 Claude Code
+5. 🔌 Model Context Protocol (MCP)
+6. 🧠 Agentes
 
 ---
 
-## 📚 Áreas de Conhecimento
+# 📚 Módulos
 
-### Fundamentos
+## 📖 Fundamentos
 
-Conceitos essenciais de Inteligência Artificial Generativa, modelos de linguagem, contexto, limitações e boas práticas.
+Conceitos essenciais para entender modelos de IA, contexto, limitações e boas práticas.
 
-### Claude AI
+**Conteúdo atual**
 
-Capacidades, funcionalidades, formas de utilização e recursos disponíveis na plataforma Claude.
+- O Que é Claude
+- AI Fluency
+- Constitutional AI
+- Capacidades do Claude
+- Contexto e Tokens
+- Limitações e Boas Práticas
 
-### Prompt Engineering
+---
 
-Estratégias para construção de prompts eficientes, obtenção de respostas consistentes e colaboração com modelos de IA.
+## 🤖 Claude AI
 
-### Claude Code
+Uso prático da plataforma Claude e seus recursos.
 
-Uso do Claude em fluxos de desenvolvimento, automação e produtividade.
+**Conteúdo atual**
 
-### Model Context Protocol (MCP)
+- Primeiras Interações
+- Trabalhando com Contexto
+- Modos de Interação
 
-Arquitetura, conceitos, ferramentas, recursos e padrões de implementação.
+---
 
-### Agentes
+## ✍️ Prompt Engineering
 
-Agentes especializados, sistemas multiagentes e orquestração de tarefas.
+Estratégias para obter melhores resultados e colaborar com modelos de IA.
 
-### Cloud AI
+**Conteúdo atual**
 
-Integração de modelos de IA com plataformas cloud e serviços corporativos.
+- Estruturando Prompts
+- Obtendo Melhores Resultados
+- Avaliando Resultados com IA
 
-### Aplicações Corporativas
+---
 
-Casos de uso relacionados a:
+## 💻 Claude Code
+
+Desenvolvimento assistido por Inteligência Artificial.
+
+**Planejado**
+
+- Introdução
+- Instalação
+- Primeiros Passos
+- Automação
+- Desenvolvimento Assistido
+
+---
+
+## 🔌 MCP
+
+Model Context Protocol e integração de ferramentas externas.
+
+**Planejado**
+
+- Conceitos Fundamentais
+- Arquitetura
+- Integrações
+- Casos de Uso
+
+---
+
+## 🧠 Agentes
+
+Arquiteturas baseadas em agentes e sistemas multiagentes.
+
+**Planejado**
+
+- Conceitos
+- Orquestração
+- Multiagentes
+- Fluxos de Trabalho
+
+---
+
+## ☁️ Cloud AI
+
+Integração de IA com plataformas cloud.
+
+**Planejado**
+
+- Azure AI
+- OpenAI
+- Cloud AI
+- Serviços Cognitivos
+
+---
+
+## 🏢 Aplicações Corporativas
+
+Casos reais envolvendo:
 
 - Infraestrutura
-- Cloud Computing
-- Microsoft 365
 - Azure
+- Microsoft 365
 - Segurança
 - Governança
 - Automação
@@ -59,70 +132,38 @@ Casos de uso relacionados a:
 
 ---
 
-## 🗂️ Estrutura do Repositório
+# 📈 Status do Projeto
 
-```text
-engenharia-ia-generativa
+✅ Fundamentos v1 concluído
 
-├── 01-fundamentos
-├── 02-claude-ai
-├── 03-prompt-engineering
-├── 04-claude-code
-├── 05-mcp
-├── 06-agentes
-├── 07-cloud-ai
-├── 08-aplicacoes-corporativas
-└── 99-recursos
-```
+🚧 Claude AI em evolução
 
----
+🚧 Prompt Engineering em evolução
 
-## 📖 Metodologia
+📋 Claude Code planejado
 
-A construção do conhecimento segue uma abordagem baseada em:
+📋 MCP planejado
 
-1. Estudo dos conceitos fundamentais
-2. Organização por tema e não por curso
-3. Aplicação prática em cenários reais
-4. Refinamento contínuo do conteúdo
-5. Compartilhamento de conhecimento de forma estruturada
+📋 Agentes planejados
 
-Os conteúdos são organizados em formato de documentação, permitindo evolução contínua sem depender da estrutura de treinamentos ou certificações específicas.
+📋 Cloud AI planejado
 
 ---
 
-## 🛠️ Tecnologias e Temas
+# 🎯 Filosofia do Projeto
 
-- Claude AI
-- Claude Code
-- Model Context Protocol (MCP)
-- Python
-- Prompt Engineering
-- Agentes de IA
-- Cloud AI
-- Azure
-- Microsoft 365
-- Automação
-- Segurança da Informação
-- Governança
-- Arquitetura de Soluções
+Este repositório não tem como objetivo reproduzir cursos ou certificações.
+
+A proposta é transformar conhecimento em uma base estruturada, reutilizável e duradoura, organizada por domínio de conhecimento e complementada por experiências práticas, laboratórios e aplicações corporativas.
+
+> Ferramentas mudam.
+>
+> Modelos evoluem.
+>
+> Conceitos sólidos permanecem.
 
 ---
 
-## 🎓 Fontes de Estudo
+# 📄 Licença
 
-Parte dos conceitos documentados neste repositório é derivada de estudos em materiais oficiais, documentação técnica, laboratórios e experiências práticas.
-
-As informações são analisadas, consolidadas e organizadas de forma independente para compor esta base de conhecimento.
-
----
-
-## 🚧 Status
-
-Projeto em desenvolvimento contínuo.
-
----
-
-## 📄 Licença
-
-MIT License
+Distribuído sob a licença MIT.
