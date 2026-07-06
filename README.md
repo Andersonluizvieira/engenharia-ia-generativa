@@ -1,5 +1,7 @@
 # 🚀 Engenharia de IA Generativa
 
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=FF9933&width=435&lines=Engenharia+de+IA+Generativa%2C+envolve+muito+mais+coisas)](https://git.io/typing-svg)
+
 ![Status](https://img.shields.io/badge/status-em_desenvolvimento-blue)
 ![Fundamentos](https://img.shields.io/badge/fundamentos-v1_concluído-success)
 ![Foco](https://img.shields.io/badge/foco-AI_Engineering-orange)
