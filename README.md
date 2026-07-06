@@ -6,7 +6,7 @@
 ![Licença](https://img.shields.io/badge/licença-MIT-green)
 
 Base de conhecimento sobre Inteligência Artificial Generativa aplicada a ambientes corporativos.dulos
-- [📈 Status do Projeto](#filosofia-do-projeto
+- [📈 Status do Projeto](#filosofia-do-projeto)
 - #-licença
 
 ---
